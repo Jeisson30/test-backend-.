@@ -1,0 +1,223 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Api/RealEstate.Api.csproj": {}
+  },
+  "projects": {
+    "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Api/RealEstate.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Api/RealEstate.Api.csproj",
+        "projectName": "RealEstate.Api",
+        "projectPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Api/RealEstate.Api.csproj",
+        "packagesPath": "/home/jeisson/.nuget/packages/",
+        "outputPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/jeisson/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Application/RealEstate.Application.csproj": {
+                "projectPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Application/RealEstate.Application.csproj"
+              },
+              "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/RealEstate.Infrastructure.csproj": {
+                "projectPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/RealEstate.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.20, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.119/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Application/RealEstate.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Application/RealEstate.Application.csproj",
+        "projectName": "RealEstate.Application",
+        "projectPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Application/RealEstate.Application.csproj",
+        "packagesPath": "/home/jeisson/.nuget/packages/",
+        "outputPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/jeisson/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/RealEstate.Infrastructure.csproj": {
+                "projectPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/RealEstate.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.119/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/RealEstate.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/RealEstate.Infrastructure.csproj",
+        "projectName": "RealEstate.Infrastructure",
+        "projectPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/RealEstate.Infrastructure.csproj",
+        "packagesPath": "/home/jeisson/.nuget/packages/",
+        "outputPath": "/home/jeisson/Escritorio/RealEstateBackend/RealEstate.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/jeisson/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.119/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

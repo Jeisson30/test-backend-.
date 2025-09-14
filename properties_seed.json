@@ -1,0 +1,16 @@
+[
+  {
+    "idOwner": "owner-1",
+    "name": "Apartamento Centro",
+    "address": "Calle 10 # 20-30, Ciudad",
+    "price": 150000000,
+    "imageUrl": "https://example.com/images/apto1.jpg"
+  },
+  {
+    "idOwner": "owner-2",
+    "name": "Casa Bosque",
+    "address": "Carrera 5 # 40-12, Zona Verde",
+    "price": 350000000,
+    "imageUrl": "https://example.com/images/casa1.jpg"
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|c:\\users\\felipe\\source\\repos\\realestatebackend\\realestate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A751D35-5EE4-42DB-98CE-8A27C11D974D}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|c:\\users\\felipe\\source\\repos\\realestatebackend\\realestate.infrastructure\\repositories\\propertyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A751D35-5EE4-42DB-98CE-8A27C11D974D}|RealEstate.Infrastructure\\RealEstate.Infrastructure.csproj|solutionrelative:realestate.infrastructure\\repositories\\propertyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|c:\\users\\felipe\\source\\repos\\realestatebackend\\realestate.api\\controllers\\propertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\controllers\\propertiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\properties_seed.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|solutionrelative:properties_seed.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|Elementos de la soluci\u00F3n{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F327908-A4EB-46AB-8BCE-D708522780D7}|RealEstate.Tests\\RealEstate.Tests.csproj|c:\\users\\felipe\\source\\repos\\realestatebackend\\realestate.tests\\propertyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F327908-A4EB-46AB-8BCE-D708522780D7}|RealEstate.Tests\\RealEstate.Tests.csproj|solutionrelative:realestate.tests\\propertyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F327908-A4EB-46AB-8BCE-D708522780D7}|RealEstate.Tests\\RealEstate.Tests.csproj|c:\\users\\felipe\\source\\repos\\realestatebackend\\realestate.tests\\realestate.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6F327908-A4EB-46AB-8BCE-D708522780D7}|RealEstate.Tests\\RealEstate.Tests.csproj|solutionrelative:realestate.tests\\realestate.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|c:\\users\\felipe\\source\\repos\\realestatebackend\\realestate.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|c:\\users\\felipe\\source\\repos\\realestatebackend\\realestate.api\\realestate.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D8420DF7-F386-4374-9793-27A9D8CFDBFC}|RealEstate.Api\\RealEstate.Api.csproj|solutionrelative:realestate.api\\realestate.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PropertyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "RelativeDocumentMoniker": "RealEstate.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "RelativeToolTip": "RealEstate.Infrastructure\\Repositories\\PropertyRepository.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAIAwwBwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T03:39:20.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "properties_seed.json",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\properties_seed.json",
+              "RelativeDocumentMoniker": "properties_seed.json",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\properties_seed.json",
+              "RelativeToolTip": "properties_seed.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T03:34:48.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-09-11T03:34:25.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\Program.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\Program.cs",
+              "RelativeToolTip": "RealEstate.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T03:29:14.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PropertyServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Tests\\PropertyServiceTests.cs",
+              "RelativeDocumentMoniker": "RealEstate.Tests\\PropertyServiceTests.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Tests\\PropertyServiceTests.cs",
+              "RelativeToolTip": "RealEstate.Tests\\PropertyServiceTests.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAkwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T03:31:37.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PropertiesController.cs",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "RelativeDocumentMoniker": "RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "RelativeToolTip": "RealEstate.Api\\Controllers\\PropertiesController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAkwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T03:30:04.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RealEstate.Tests",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Tests\\RealEstate.Tests.csproj",
+              "RelativeDocumentMoniker": "RealEstate.Tests\\RealEstate.Tests.csproj",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Tests\\RealEstate.Tests.csproj",
+              "RelativeToolTip": "RealEstate.Tests\\RealEstate.Tests.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T03:30:36.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RealEstate.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\appsettings.json",
+              "RelativeToolTip": "RealEstate.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T03:28:43.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RealEstate.Api",
+              "DocumentMoniker": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\RealEstate.Api.csproj",
+              "RelativeDocumentMoniker": "RealEstate.Api\\RealEstate.Api.csproj",
+              "ToolTip": "C:\\Users\\Felipe\\source\\repos\\RealEstateBackend\\RealEstate.Api\\RealEstate.Api.csproj",
+              "RelativeToolTip": "RealEstate.Api\\RealEstate.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T03:27:49.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
